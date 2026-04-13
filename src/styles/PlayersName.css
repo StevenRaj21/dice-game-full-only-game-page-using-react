@@ -1,0 +1,13 @@
+.player-Headers {
+    display: flex;
+    justify-content: space-evenly;
+    text-align: center;
+    margin-top: 65px;
+    color: rgb(252, 252, 253);
+    gap: 200px;
+}
+
+.player-Headers p {
+    font-size: 60px;
+    font-weight: 400;
+}

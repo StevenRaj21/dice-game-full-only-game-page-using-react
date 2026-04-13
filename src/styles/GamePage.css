@@ -1,0 +1,49 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@100..900&display=swap');
+
+
+/* GAME CONTAINER */
+
+.game-container {
+    width: 70vw;
+    height: 90vh;
+    padding: 10px;
+
+    background: linear-gradient(
+        to right,
+         #00000053 50%,
+        #01032c5a 50%
+       
+    );
+
+    transition: background .3s ease;
+    position: relative;
+}
+
+.game-container:hover {
+    background: linear-gradient(
+        to right,
+        #01032c33 50%,
+        #11111154 50%
+    );
+}
+
+/* .main-header {
+    color: #ffffff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    font-weight: 500;
+    width: fit-content;
+    margin: 20px auto 0;
+    padding: 8px 14px;
+    border-radius: 10px;
+    transition: .25s;
+    cursor: pointer;
+} */
+
+.main-header h3 {
+    font-size: 20px;
+    font-weight: 300;
+}
+

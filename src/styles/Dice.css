@@ -1,0 +1,21 @@
+.dice-container {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  gap: 80px;
+  margin: 20px 0 20px;
+}
+
+.dice-container img {
+  width: 100px;
+  height: 100px;
+  object-fit: contain;
+  filter: drop-shadow(0 12px 24px rgba(0, 0, 0, 0.2));
+  transition: transform 0.2s ease;
+  cursor: pointer;
+}
+
+.dice-container img:hover {
+  transform: scale(1.05); /* zoom effect */
+}
