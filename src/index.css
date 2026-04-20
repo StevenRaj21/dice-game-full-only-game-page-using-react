@@ -7,15 +7,4 @@
     font-family: "Montserrat", sans-serif;
 }
 
-/* BODY */
-
-body {
-    background-image: url("./assets/images/gamesectionbg.png");
-    background-size: cover;
-    height: 100vh;
-    /* background: linear-gradient(to right, #d9a46b, #eac199); */
-    display: flex;
-    justify-content: center;
-    align-items: center;
-}
 
