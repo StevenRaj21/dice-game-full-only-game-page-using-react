@@ -1,10 +1,11 @@
 import "../styles/Buttons.css";
-const DefaultButtons = (props) => {
-    return(
-    <>
-        <div>{props.mybutton}</div>
-    </>
-)
-}
+
+const DefaultButtons = ({ text, onClick, className }) => {
+  return (
+    <button className={className} onClick={onClick}>
+      {text}
+    </button>
+  );
+};
 
 export default DefaultButtons;

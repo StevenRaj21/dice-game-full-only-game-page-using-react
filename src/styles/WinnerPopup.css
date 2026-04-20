@@ -1,0 +1,92 @@
+/* OVERLAY */
+.popup-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+/* COMMON CARD */
+.popup-card {
+  width: 500px;
+  padding: 30px;
+  border-radius: 16px;
+  text-align: center;
+  transition: 0.3s;
+}
+
+/* TITLE */
+.popup-card h1 {
+  font-size: 22px;
+  line-height: 1.4;
+  margin-bottom: 20px;
+}
+
+/* BUTTONS */
+.popup-buttons {
+  display: flex;
+  justify-content: space-around;
+  margin-top: 20px;
+}
+
+.popup-buttons button {
+  padding: 10px 16px;
+  border: none;
+  border-radius: 10px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+
+/* DARK MODE */
+
+
+.page.dark .popup-overlay {
+  background: rgba(0, 0, 0, 0.7);
+}
+
+.page.dark .popup-card {
+  background: #190181f3;
+  color: #fff;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.8);
+}
+
+.page.dark .popup-buttons button {
+  background-color: #020202;
+  color: #ffffff;
+  font-weight: 600;
+}
+
+.page.dark .popup-buttons button:hover {
+  background-color: #140303;
+}
+
+
+/* LIGHT MODE */
+
+
+.page.light .popup-overlay {
+  background: rgba(3, 163, 83, 0);
+}
+
+.page.light .popup-card {
+  background: #ED9752;
+  color: #111;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+.page.light .popup-buttons button {
+  background-color: #FBE3C3;
+  color: #0f010e;
+  font-weight: 600;
+}
+
+.page.light .popup-buttons button:hover {
+  background-color: #FFF0C0;
+}
